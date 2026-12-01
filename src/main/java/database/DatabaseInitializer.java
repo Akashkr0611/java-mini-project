@@ -169,7 +169,8 @@ public final class DatabaseInitializer {
 
             List<String> missingTables = findMissingTables();
             if (missingTables.isEmpty()) {
-                System.out.println("Success: All 7 tables verified in '" + DBConnection.getDatabaseName() + "': " + EXPECTED_TABLES);
+                System.out.println("Success: All " + EXPECTED_TABLES.size() + " tables verified in '"
+                        + DBConnection.getDatabaseName() + "': " + EXPECTED_TABLES);
             } else {
                 System.err.println("Warning: Missing tables in '" + DBConnection.getDatabaseName() + "': " + missingTables);
             }
