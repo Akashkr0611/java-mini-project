@@ -1,0 +1,33 @@
+# Compiled Java and Maven build outputs
+*.class
+target/
+out/
+build/
+
+# Local credentials and environment-specific configuration
+src/main/resources/db.properties
+.env
+*.local.properties
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# IDE metadata
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
